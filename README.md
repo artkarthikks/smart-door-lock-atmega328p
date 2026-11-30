@@ -30,7 +30,7 @@ Embedded password-based access control system built around the **ATmega328P** mi
 ### Simulation States
 ![Entering Password](images/entering-password.jpeg)
 ![Correct Password](images/correct-password.jpeg)
-![Incorrect Password](images/wrong-password.jpeg)
+![Incorrect Password](images/incorrect-password.jpeg)
 
 ### Hardware Model
 ![Final Model](images/final-model.jpeg)
