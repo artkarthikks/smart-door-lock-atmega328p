@@ -28,7 +28,7 @@ Embedded password-based access control system built around the **ATmega328P** mi
 ![Circuit Overview](images/circuit-overview.png)
 
 ### Simulation States
-![Entering Password](images/Entering%20the%20password.png)
+![Entering Password](images/entering-password.png)
 ![Correct Password](images/correct-password.png)
 ![Incorrect Password](images/incorrect-password.png)
 
