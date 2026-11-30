@@ -25,14 +25,14 @@ Embedded password-based access control system built around the **ATmega328P** mi
 ## Visuals
 
 ### Circuit Diagram
-![Circuit Overview](images/circuit-overview.png)
+![Circuit Overview](images/circuit-overview.jpeg)
 
 ### Simulation States
-![Entering Password](images/entering-password.png)
-![Correct Password](images/correct-password.png)
-![Incorrect Password](images/incorrect-password.png)
+![Entering Password](images/entering-password.jpeg)
+![Correct Password](images/correct-password.jped)
+![Incorrect Password](images/incorrect-password.jpeg)
 
 ### Hardware Model
-![Final Model](images/final-model.png)
-![Final Working Model](images/final-working-model.png)
+![Final Model](images/final-model.jpeg)
+![Final Working Model](images/final-working-model.jpeg)
 ![Perfboard Soldering and Wiring](images/perfboard-soldering.jpeg)
