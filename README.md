@@ -35,4 +35,4 @@ Embedded password-based access control system built around the **ATmega328P** mi
 ### Hardware Model
 ![Final Model](images/final-model.png)
 ![Final Working Model](images/final-working-model.png)
-![Perfboard Soldering and Wiring](images/perfboard-soldering.jpg)
+![Perfboard Soldering and Wiring](images/perfboard-soldering.jpeg)
