@@ -4,7 +4,7 @@ Embedded password-based access control system built around the **ATmega328P** mi
 
 ## Team & Contribution
 - **Team Members:** Diya Pradeep, Karthik K S, Meritta Elizabeth S
-- **My Role:** [Fill in your specific contribution, e.g., Proteus simulation, firmware logic, hardware assembly, and testing]
+- **My Role:** Proteus simulation, firmware logic, hardware assembly, and testing.
 
 ## Hardware & Components
 - ATmega328P microcontroller (with 16 MHz crystal and 22 pF capacitors)
